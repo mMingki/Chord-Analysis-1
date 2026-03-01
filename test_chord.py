@@ -1,7 +1,7 @@
 import librosa
 import numpy as np
 
-y, sr = librosa.load("audio/cmaj7_piano.wav", sr=None)
+y, sr = librosa.load("audio/cmaj7_piano_B_velocity_down.wav", sr=None)
 
 chroma = librosa.feature.chroma_cqt(y=y, sr=sr)
 
@@ -25,3 +25,6 @@ for chord, score in results.items():
     print(chord, score)
 
 print("predicted chord:", max(results, key=results.get))
+
+print("chroma shape:", chroma.shape)
+print("chroma mean (per pitch class):", chroma_mean)
