@@ -28,3 +28,13 @@ print("predicted chord:", max(results, key=results.get))
 
 print("chroma shape:", chroma.shape)
 print("chroma mean (per pitch class):", chroma_mean)
+
+
+import matplotlib.pyplot as plt
+
+pitch_classes = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B']
+plt.bar(pitch_classes, chroma_mean)
+plt.title('Chroma Mean for B-low Experiment')
+plt.ylabel('Normalized Energy')
+plt.show()
+

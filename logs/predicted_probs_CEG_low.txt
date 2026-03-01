@@ -1,0 +1,6 @@
+audio/cmaj7_piano_C_velocity_down.wav
+Predicted probabilities -> C: 0.0861, C:maj7: 0.7155
+audio/cmaj7_piano_E_velocity_down.wav
+Predicted probabilities -> C: 0.4767, C:maj7: 0.6853
+audio/cmaj7_piano_G_velocity_down.wav
+Predicted probabilities -> C: 0.3273, C:maj7: 0.7339
